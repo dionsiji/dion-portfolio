@@ -1,0 +1,26 @@
+{% extends "layout.html" %}
+
+{% block content %}
+<div class="modal"
+    style="display: block; position: relative; background: transparent; backdrop-filter: none; height: auto;">
+    <div class="modal-content" style="margin: 50px auto; max-width: 400px;">
+        <h2>Admin Login</h2>
+        <form method="POST" action="{{ url_for('login') }}">
+            <div style="margin-bottom: 15px;">
+                <label for="username">Username</label>
+                <input type="text" id="username" name="username" required
+                    style="width: 100%; padding: 10px; margin-top: 5px; box-sizing: border-box;">
+            </div>
+            <div style="margin-bottom: 15px;">
+                <label for="password">Password</label>
+                <input type="password" id="password" name="password" required
+                    style="width: 100%; padding: 10px; margin-top: 5px; box-sizing: border-box;">
+            </div>
+            {% if error %}
+            <p style="color: red;">{{ error }}</p>
+            {% endif %}
+            <button type="submit" class="cta-btn" style="width: 100%;">Login</button>
+        </form>
+    </div>
+</div>
+{% endblock %}

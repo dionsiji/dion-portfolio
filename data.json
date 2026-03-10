@@ -1,0 +1,130 @@
+{
+  "profile": {
+    "name": "Dion Siji",
+    "title": "MCA Student & Developer",
+    "email": "dionsijik@gmail.com",
+    "github": "https://github.com/dionsiji",
+    "linkedin": "https://www.linkedin.com/in/dionsiji/",
+    "location": "Kochi, Kerala, India",
+    "phone": "9074311420",
+    "summary": "I am an MCA student and developer focused on backend systems, intelligent applications, and modern web development.",
+    "interests": "My interests include Python, Artificial Intelligence, and building scalable software systems.",
+    "passion": "I enjoy building real-world projects that combine strong backend architecture with clean and intuitive user experiences."
+  },
+  "about": {
+    "paragraphs": [
+      "I am currently pursuing a Master of Computer Applications (MCA) at Rajagiri College of Social Sciences.",
+      "My development journey began with Java and Spring Boot where I built backend-driven web applications. Over time my focus shifted toward Python, intelligent systems, and building scalable software.",
+      "I enjoy solving real-world problems through software and constantly improving my skills through hands-on projects.",
+      "My goal is to grow into an AI engineer capable of building impactful intelligent systems."
+    ]
+  },
+  "current_focus": [
+    "Python Development",
+    "Artificial Intelligence and Machine Learning",
+    "Backend System Design",
+    "Computer Networks and Internet Architecture",
+    "Building Scalable Web Applications"
+  ],
+  "tech_stack": {
+    "languages": [
+      "Python",
+      "Java",
+      "JavaScript",
+      "SQL",
+      "Dart"
+    ],
+    "frameworks": [
+      "Django",
+      "Spring Boot",
+      "React",
+      "Flutter"
+    ],
+    "tools": [
+      "Git",
+      "GitHub",
+      "Vite",
+      "Netlify"
+    ]
+  },
+  "projects": [
+    {
+      "title": "The Concierge",
+      "description": "A luxury restaurant reservation system designed to simulate the booking experience of a high-end dining establishment. Users can select tables, manage reservation times, and the system prevents double booking conflicts.",
+      "tech_stack": [
+        "Python",
+        "Django",
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ],
+      "tags": [
+        "Backend System",
+        "Reservation Platform",
+        "Full Stack App"
+      ],
+      "github": "https://github.com/dionsiji/the-concierge",
+      "live": null
+    },
+    {
+      "title": "MealMate",
+      "description": "A full-stack meal planning web application built with Java Spring Boot that helps users organize and manage meal selections efficiently.",
+      "tech_stack": [
+        "Java",
+        "Spring Boot",
+        "MySQL",
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ],
+      "tags": [
+        "Full Stack Application",
+        "Backend API",
+        "Database Driven App"
+      ],
+      "github": "https://github.com/dionsiji/MealMate",
+      "live": "https://mealmate-kf5b.onrender.com/",
+      "hosted": true,
+      "note": "This project may take 2-3 minutes to load on the first visit due to cold start hosting."
+    },
+    {
+      "title": "Xiexie",
+      "description": "An interactive Sudoku web application built with React featuring dynamic puzzle generation, rule validation logic, and a persistent leaderboard system.",
+      "tech_stack": [
+        "React",
+        "JavaScript",
+        "Vite",
+        "HTML",
+        "CSS"
+      ],
+      "tags": [
+        "Frontend Application",
+        "Game Logic System",
+        "React App"
+      ],
+      "github": "https://github.com/dionsiji/xiexie-sudoku",
+      "live": "https://xiexie-sudoku.netlify.app/",
+      "hosted": true
+    },
+    {
+      "title": "SneakStore",
+      "description": "A sneaker store application built with Flutter showcasing a modern e-commerce styled product browsing experience.",
+      "tech_stack": [
+        "Flutter",
+        "Dart"
+      ],
+      "tags": [
+        "Mobile UI",
+        "Flutter App",
+        "Frontend Interface"
+      ],
+      "github": "https://github.com/dionsiji/Sneak-Store",
+      "live": null
+    }
+  ],
+  "contact": {
+    "github": "https://github.com/dionsiji",
+    "linkedin": "https://www.linkedin.com/in/dionsiji/",
+    "message": "I am always open to collaboration, learning opportunities, and internships related to software development or artificial intelligence."
+  }
+}
