@@ -297,6 +297,10 @@ body {
 /* ==============================
    SECTION HEADERS
    ============================== */
+.section-header {
+    text-align: center;
+}
+
 .section-header h3 {
     font-family: var(--font-heading);
     font-size: 3.5rem;
@@ -375,6 +379,7 @@ body {
     min-height: 100vh;
     padding: 120px 10%;
     display: block;
+    text-align: center;
 }
 
 .project-grid {
@@ -496,14 +501,20 @@ body {
     justify-content: center;
 }
 
-/* Responsive */
-@media (max-width: 1024px) {
-    .section-content-centered {
-        width: 90%;
-    }
+/* ==============================
+   RESPONSIVE (Mobile Compatibility)
+   ============================== */
 
+@media (max-width: 1200px) {
+    .section-content-centered {
+        width: 85%;
+    }
+}
+
+@media (max-width: 1024px) {
     .project-grid {
         grid-template-columns: 1fr;
+        gap: 40px;
     }
 
     .tech-grid {
@@ -511,6 +522,160 @@ body {
     }
 
     .name {
-        font-size: 3.5rem;
+        font-size: 4.5rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .nav-bar {
+        padding: 15px 0;
+    }
+
+    .nav-links {
+        gap: 20px;
+    }
+
+    .nav-links a {
+        font-size: 0.8rem;
+    }
+
+    .section-content-centered {
+        width: 90%;
+    }
+
+    .section {
+        min-height: 80vh;
+        /* Reduced vertical space */
+        padding: 60px 0;
+    }
+
+    .name {
+        font-size: 3.2rem;
+    }
+
+    .section-header h3 {
+        font-size: 2.6rem;
+        margin-bottom: 25px;
+    }
+
+    /* Hero Buttons Alignment */
+    .cta-group {
+        flex-direction: column;
+        gap: 12px;
+        margin-top: 40px;
+        align-items: center;
+        /* Center buttons */
+    }
+
+    .cta-btn {
+        width: 100%;
+        max-width: 300px;
+        /* Constrain button width */
+        text-align: center;
+        justify-content: center;
+        padding: 15px 30px;
+        /* Reduced padding */
+    }
+
+    .project-card {
+        padding: 35px 25px;
+        text-align: center;
+        /* Center contents for mobile */
+    }
+
+    .card h4 {
+        font-size: 1.7rem;
+    }
+
+    /* Project Buttons Alignment */
+    .project-buttons {
+        flex-direction: column;
+        gap: 10px;
+        align-items: center;
+        /* Center buttons */
+    }
+
+    .project-btn {
+        width: 100%;
+        max-width: 250px;
+        /* Keep them neat */
+        justify-content: center;
+        padding: 10px 20px;
+        font-size: 0.8rem;
+    }
+
+    .tech-grid {
+        gap: 25px;
+    }
+
+    .contact-links-grid {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .contact-card i {
+        font-size: 2.2rem;
+    }
+
+    .section.projects {
+        padding: 80px 5%;
+        /* Reduced spacing */
+    }
+}
+
+@media (max-width: 480px) {
+    .nav-bar {
+        padding: 12px 5%;
+    }
+
+    .nav-links a {
+        font-size: 0.7rem;
+        letter-spacing: 0.01em;
+    }
+
+    .name {
+        font-size: 2.6rem;
+        margin-bottom: 10px;
+    }
+
+    .title {
+        font-size: 1rem;
+        margin-bottom: 25px;
+    }
+
+    .hero-description p {
+        font-size: 0.95rem;
+    }
+
+    .section-header h3 {
+        font-size: 2.2rem;
+    }
+
+    .about-paragraph {
+        font-size: 1rem;
+        line-height: 1.6;
+    }
+
+    .focus-item {
+        padding: 12px 15px;
+        width: 100%;
+        font-size: 0.9rem;
+    }
+
+    .tech-tag {
+        padding: 6px 10px;
+        font-size: 0.8rem;
+    }
+
+    .summary {
+        margin-bottom: 15px;
+    }
+
+    .project-grid {
+        margin-top: 30px;
+    }
+
+    #bg-layer {
+        opacity: 0.3;
     }
 }

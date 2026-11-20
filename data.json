@@ -28,23 +28,35 @@
   ],
   "tech_stack": {
     "languages": [
-      "Python",
       "Java",
+      "Python",
       "JavaScript",
+      "C",
       "SQL",
       "Dart"
     ],
     "frameworks": [
-      "Django",
       "Spring Boot",
+      "Django",
       "React",
-      "Flutter"
+      "Flutter",
+      "JPA/Hibernate",
+      "Maven",
+      "JWT"
+    ],
+    "databases": [
+      "PostgreSQL",
+      "MySQL",
+      "Oracle DBMS"
     ],
     "tools": [
       "Git",
       "GitHub",
+      "Docker",
+      "VS Code",
       "Vite",
-      "Netlify"
+      "Netlify",
+      "Render"
     ]
   },
   "projects": [
@@ -83,9 +95,8 @@
         "Database Driven App"
       ],
       "github": "https://github.com/dionsiji/MealMate",
-      "live": "https://mealmate-kf5b.onrender.com/",
-      "hosted": true,
-      "note": "This project may take 2-3 minutes to load on the first visit due to cold start hosting."
+      "live": null,
+      "hosted": false
     },
     {
       "title": "Xiexie",
@@ -120,6 +131,82 @@
       ],
       "github": "https://github.com/dionsiji/Sneak-Store",
       "live": null
+    },
+    {
+      "title": "Faculty Recruitment Management System",
+      "description": "Leading a student team developing a Django-based recruitment portal for Rajagiri Institutions. Driving UI development, testing, Git-based collaboration and feature integration across multiple user roles.",
+      "tech_stack": [
+        "Python",
+        "Django",
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ],
+      "tags": [
+        "Ongoing Project",
+        "Team Lead",
+        "Full Stack App"
+      ],
+      "github": null,
+      "live": null,
+      "ongoing": true,
+      "org": "RLabZ"
+    }
+  ],
+  "experience": [
+    {
+      "title": "Java Intern (Full-Time Onsite)",
+      "company": "WizzFinancial Services LTD",
+      "period": "Apr 2026 – May 2026",
+      "responsibilities": [
+        "Contributed to the development and maintenance of enterprise-grade production applications using Java and Spring Boot.",
+        "Designed, implemented and tested RESTful APIs using Spring Boot, JPA/Hibernate, Maven, JWT authentication and SQL databases.",
+        "Debugged production issues, implemented new features and supported deployment and maintenance activities.",
+        "Collaborated in an Agile development environment using Git while following clean coding and software engineering best practices."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree": "Master of Computer Applications",
+      "institution": "Rajagiri College of Social Sciences",
+      "period": "2025 – Present"
+    },
+    {
+      "degree": "Java Full Stack Development Program",
+      "institution": "Luminar Technolab",
+      "period": "2024 – 2025"
+    },
+    {
+      "degree": "Bachelor of Computer Applications",
+      "institution": "Amrita School of Arts and Sciences",
+      "period": "2021 – 2024"
+    },
+    {
+      "degree": "Higher Secondary Certificate (HSC)",
+      "institution": "Rajagiri Christu Jayanthi Public School",
+      "period": "2021",
+      "grade": "82%"
+    },
+    {
+      "degree": "Secondary School Certificate (SSC)",
+      "institution": "Rajagiri Christu Jayanthi Public School",
+      "period": "2019",
+      "grade": "82%"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Artificial Intelligence Fundamentals",
+      "issuer": "IBM SkillsBuild"
+    },
+    {
+      "name": "Data Fundamentals",
+      "issuer": "IBM SkillsBuild"
+    },
+    {
+      "name": "AWS Cloud Practitioner Essentials",
+      "issuer": "Amazon Web Services"
     }
   ],
   "contact": {

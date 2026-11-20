@@ -73,7 +73,7 @@ def logout():
 
 @app.route('/download_resume')
 def download_resume():
-    return send_from_directory(directory='.', path='23_Dion_Siji_Resume.pdf', as_attachment=True)
+    return send_from_directory(directory='.', path='CV_new_Dion.pdf', as_attachment=True, download_name='Dion_Siji_Resume.pdf')
 
 if __name__ == '__main__':
     app.run(debug=True, host = "0.0.0.0", port = 5000)

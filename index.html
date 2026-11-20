@@ -1,214 +1,454 @@
-{% extends "layout.html" %}
+<!DOCTYPE html>
+<html lang="en">
 
-{% block content %}
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Portfolio of Dion Siji - MCA Student & Developer focused on backend systems, AI, and modern web development.">
 
-<!-- Loading Screen (Richard Mille Style - Fixed & Bold) -->
-<div id="loading-screen" class="loading-screen">
-    <div class="loading-content">
-        <div class="loading-name">DION SIJI</div>
+    <title>Dion Siji - Portfolio</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Roboto:wght@300;400;500;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="static/style.css">
+    <link rel="stylesheet" href="static/style_additions.css">
+
+</head>
+
+<body>
+
+    <div id="bg-layer"></div>
+
+    <div class="container">
+
+        <!-- Loading Screen -->
+        <div id="loading-screen" class="loading-screen">
+            <div class="loading-content">
+                <div class="loading-name">DION SIJI</div>
+            </div>
+        </div>
+
+        <!-- Navigation -->
+        <nav class="nav-bar">
+            <div class="nav-links">
+                <a href="#experience" class="scroll-link">Experience</a>
+                <a href="#projects" class="scroll-link">Projects</a>
+                <a href="#techstack" class="scroll-link">Tech Stack</a>
+                <a href="#education" class="scroll-link">Education</a>
+                <a href="#contact" class="scroll-link">Contact</a>
+            </div>
+        </nav>
+
+        <main class="main-container scroll-container">
+
+            <!-- HERO -->
+            <section class="section profile-hero" id="profile">
+                <div class="section-content-centered">
+                    <div class="profile-content">
+                        <h1 class="name">Dion Siji</h1>
+                        <h2 class="title type-writer" data-text="MCA Student & Developer"></h2>
+
+                        <div class="hero-description">
+                            <p class="summary">
+                                I am an MCA student and developer focused on backend systems,
+                                intelligent applications, and modern web development.
+                            </p>
+                            <p class="summary">
+                                My interests include Python, Artificial Intelligence,
+                                and building scalable software systems.
+                            </p>
+                            <p class="summary">
+                                I enjoy building real-world projects that combine strong backend
+                                architecture with clean and intuitive user experiences.
+                            </p>
+                        </div>
+
+                        <div class="cta-group">
+                            <a href="#projects" class="cta-btn scroll-link">View Projects</a>
+                            <a href="https://github.com/dionsiji" target="_blank" class="cta-btn secondary">
+                                <i class="fab fa-github"></i> GitHub
+                            </a>
+                            <a href="https://www.linkedin.com/in/dionsiji/" target="_blank" class="cta-btn secondary">
+                                <i class="fab fa-linkedin"></i> LinkedIn
+                            </a>
+                            <a href="/download_resume" class="cta-btn secondary">
+                                <i class="fas fa-download"></i> Resume
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+
+            <!-- ABOUT -->
+            <section class="section about" id="about">
+                <div class="section-content-centered">
+                    <div class="section-header">
+                        <h3>About</h3>
+                    </div>
+                    <div class="about-content">
+                        <p class="about-paragraph">
+                            I am currently pursuing a Master of Computer Applications (MCA)
+                            at Rajagiri College of Social Sciences.
+                        </p>
+                        <p class="about-paragraph">
+                            My development journey began with Java and Spring Boot where I
+                            built backend-driven web applications. Over time my focus shifted toward Python,
+                            intelligent systems, and building scalable software.
+                        </p>
+                        <p class="about-paragraph">
+                            I enjoy solving real-world problems through software and constantly improving my skills
+                            through hands-on projects.
+                        </p>
+                        <p class="about-paragraph">
+                            My goal is to grow into an AI engineer capable of building
+                            impactful intelligent systems.
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+
+            <!-- CURRENT FOCUS -->
+            <section class="section current-focus" id="focus">
+                <div class="section-content-centered">
+                    <div class="section-header">
+                        <h3>Current Focus</h3>
+                    </div>
+                    <div class="focus-list">
+                        <div class="focus-item">
+                            <span class="focus-icon"><i class="fas fa-chevron-right"></i></span>
+                            <span>Python Development</span>
+                        </div>
+                        <div class="focus-item">
+                            <span class="focus-icon"><i class="fas fa-chevron-right"></i></span>
+                            <span>Artificial Intelligence and Machine Learning</span>
+                        </div>
+                        <div class="focus-item">
+                            <span class="focus-icon"><i class="fas fa-chevron-right"></i></span>
+                            <span>Backend System Design</span>
+                        </div>
+                        <div class="focus-item">
+                            <span class="focus-icon"><i class="fas fa-chevron-right"></i></span>
+                            <span>Computer Networks and Internet Architecture</span>
+                        </div>
+                        <div class="focus-item">
+                            <span class="focus-icon"><i class="fas fa-chevron-right"></i></span>
+                            <span>Building Scalable Web Applications</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- TECH STACK -->
+            <section class="section tech-stack" id="techstack">
+                <div class="section-content-centered">
+                    <div class="section-header">
+                        <h3>Tech Stack</h3>
+                    </div>
+                    <div class="tech-grid">
+                        <div class="tech-group">
+                            <h4>Languages</h4>
+                            <div class="tech-tags">
+                                <span class="tech-tag">Java</span>
+                                <span class="tech-tag">Python</span>
+                                <span class="tech-tag">JavaScript</span>
+                                <span class="tech-tag">C</span>
+                                <span class="tech-tag">SQL</span>
+                                <span class="tech-tag">Dart</span>
+                            </div>
+                        </div>
+                        <div class="tech-group">
+                            <h4>Backend</h4>
+                            <div class="tech-tags">
+                                <span class="tech-tag">Spring Boot</span>
+                                <span class="tech-tag">Django</span>
+                                <span class="tech-tag">REST APIs</span>
+                                <span class="tech-tag">JPA/Hibernate</span>
+                                <span class="tech-tag">Maven</span>
+                                <span class="tech-tag">JWT</span>
+                            </div>
+                        </div>
+                        <div class="tech-group">
+                            <h4>Frontend</h4>
+                            <div class="tech-tags">
+                                <span class="tech-tag">React</span>
+                                <span class="tech-tag">Flutter</span>
+                                <span class="tech-tag">HTML5</span>
+                                <span class="tech-tag">CSS3</span>
+                            </div>
+                        </div>
+                        <div class="tech-group">
+                            <h4>Databases</h4>
+                            <div class="tech-tags">
+                                <span class="tech-tag">PostgreSQL</span>
+                                <span class="tech-tag">MySQL</span>
+                                <span class="tech-tag">Oracle DBMS</span>
+                            </div>
+                        </div>
+                        <div class="tech-group">
+                            <h4>Tools &amp; Platforms</h4>
+                            <div class="tech-tags">
+                                <span class="tech-tag">Git</span>
+                                <span class="tech-tag">GitHub</span>
+                                <span class="tech-tag">Docker</span>
+                                <span class="tech-tag">VS Code</span>
+                                <span class="tech-tag">Vite</span>
+                                <span class="tech-tag">Netlify</span>
+                                <span class="tech-tag">Render</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+
+            <!-- PROJECTS -->
+            <section class="section projects" id="projects">
+                <div class="section-content-centered">
+                    <div class="section-header">
+                        <h3>Projects</h3>
+                    </div>
+                </div>
+
+                <div class="project-grid">
+                    <!-- Concierge -->
+                    <div class="card project-card">
+                        <h4>The Concierge</h4>
+                        <p class="project-description">
+                            A luxury restaurant reservation system designed using <strong>Django</strong>, simulating
+                            high-end dining bookings. Users can manage reservations and avoid scheduling conflicts.
+                        </p>
+                        <div class="project-buttons">
+                            <a href="https://github.com/dionsiji/the-concierge" target="_blank"
+                                class="project-btn secondary-btn">
+                                <i class="fab fa-github"></i> View GitHub
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- MealMate -->
+                    <div class="card project-card">
+                        <h4>MealMate</h4>
+                        <p class="project-description">
+                            A full-stack meal planning web application built with Java Spring Boot that helps users
+                            organize and manage meal selections efficiently.
+                        </p>
+                        <div class="project-buttons">
+                            <a href="https://github.com/dionsiji/MealMate" target="_blank"
+                                class="project-btn secondary-btn">
+                                <i class="fab fa-github"></i> View GitHub
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Xiexie -->
+                    <div class="card project-card">
+                        <div class="hosted-badge">Hosted</div>
+                        <h4>Xiexie</h4>
+                        <p class="project-description">
+                            Interactive Sudoku game built with React featuring dynamic puzzle generation and rule
+                            validation.
+                        </p>
+                        <div class="project-buttons">
+                            <a href="https://xiexie-sudoku.netlify.app/" target="_blank"
+                                class="project-btn primary-btn">
+                                <i class="fas fa-lightbulb"></i> View Project
+                            </a>
+                            <a href="https://github.com/dionsiji/xiexie-sudoku" target="_blank"
+                                class="project-btn secondary-btn">
+                                <i class="fab fa-github"></i> View GitHub
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- SneakStore -->
+                    <div class="card project-card">
+                        <h4>SneakStore</h4>
+                        <p class="project-description">
+                            A sneaker store application built with Flutter showcasing a modern e-commerce styled product browsing experience.
+                        </p>
+                        <div class="project-buttons">
+                            <a href="https://github.com/dionsiji/Sneak-Store" target="_blank"
+                                class="project-btn secondary-btn">
+                                <i class="fab fa-github"></i> View GitHub
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Faculty Recruitment Management System -->
+                    <div class="card project-card">
+                        <div class="ongoing-badge">Ongoing</div>
+                        <h4>Faculty Recruitment System</h4>
+                        <p class="project-description">
+                            Leading a student team at <strong>RLabZ</strong> to build a Django-based recruitment portal
+                            for Rajagiri Institutions, handling multi-role workflows, UI development, and Git-based
+                            team collaboration.
+                        </p>
+                        <div class="project-buttons">
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- GITHUB SECTION -->
+            <section class="section github-section" id="github">
+                <div class="section-content-centered">
+                    <div class="section-header">
+                        <h3>GitHub</h3>
+                    </div>
+                    <div class="github-content">
+                        <p>I regularly build projects to improve my development skills and explore new technologies.</p>
+                        <p>You can explore all my repositories and ongoing work on GitHub.</p>
+                        <div class="github-cta">
+                            <a href="https://github.com/dionsiji" target="_blank" class="cta-btn">
+                                <i class="fab fa-github"></i> View GitHub
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+
+            <!-- EXPERIENCE -->
+            <section class="section experience-section" id="experience">
+                <div class="section-content-centered">
+                    <div class="section-header">
+                        <h3>Experience</h3>
+                    </div>
+                    <div class="experience-list">
+                        <div class="experience-card">
+                            <div class="exp-header">
+                                <div class="exp-title-group">
+                                    <h4 class="exp-role">Java Intern <span class="exp-type">(Full-Time Onsite)</span></h4>
+                                    <p class="exp-company">WizzFinancial Services LTD</p>
+                                </div>
+                                <span class="exp-period">Apr 2026 – May 2026</span>
+                            </div>
+                            <ul class="exp-responsibilities">
+                                <li>Contributed to the development and maintenance of enterprise-grade production applications using Java and Spring Boot.</li>
+                                <li>Designed, implemented and tested RESTful APIs using Spring Boot, JPA/Hibernate, Maven, JWT authentication and SQL databases.</li>
+                                <li>Debugged production issues, implemented new features and supported deployment and maintenance activities.</li>
+                                <li>Collaborated in an Agile development environment using Git while following clean coding and software engineering best practices.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+
+            <!-- EDUCATION -->
+            <section class="section education-section" id="education">
+                <div class="section-content-centered">
+                    <div class="section-header">
+                        <h3>Education</h3>
+                    </div>
+                    <div class="education-list">
+                        <div class="edu-item">
+                            <div class="edu-degree">Master of Computer Applications</div>
+                            <div class="edu-institution">Rajagiri College of Social Sciences</div>
+                            <div class="edu-period">2025 – Present</div>
+                        </div>
+                        <div class="edu-item">
+                            <div class="edu-degree">Java Full Stack Development Program</div>
+                            <div class="edu-institution">Luminar Technolab</div>
+                            <div class="edu-period">2024 – 2025</div>
+                        </div>
+                        <div class="edu-item">
+                            <div class="edu-degree">Bachelor of Computer Applications</div>
+                            <div class="edu-institution">Amrita School of Arts and Sciences</div>
+                            <div class="edu-period">2021 – 2024</div>
+                        </div>
+                        <div class="edu-item">
+                            <div class="edu-degree">Higher Secondary Certificate (HSC)</div>
+                            <div class="edu-institution">Rajagiri Christu Jayanthi Public School</div>
+                            <div class="edu-period">2021 &nbsp;·&nbsp; <span class="edu-grade">82%</span></div>
+                        </div>
+                        <div class="edu-item">
+                            <div class="edu-degree">Secondary School Certificate (SSC)</div>
+                            <div class="edu-institution">Rajagiri Christu Jayanthi Public School</div>
+                            <div class="edu-period">2019 &nbsp;·&nbsp; <span class="edu-grade">82%</span></div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+
+            <!-- CERTIFICATIONS -->
+            <section class="section certifications-section" id="certifications">
+                <div class="section-content-centered">
+                    <div class="section-header">
+                        <h3>Certifications</h3>
+                    </div>
+                    <div class="cert-list">
+                        <div class="cert-item">
+                            <i class="fas fa-certificate cert-icon"></i>
+                            <div class="cert-info">
+                                <div class="cert-name">Artificial Intelligence Fundamentals</div>
+                                <div class="cert-issuer">IBM SkillsBuild</div>
+                            </div>
+                        </div>
+                        <div class="cert-item">
+                            <i class="fas fa-certificate cert-icon"></i>
+                            <div class="cert-info">
+                                <div class="cert-name">Data Fundamentals</div>
+                                <div class="cert-issuer">IBM SkillsBuild</div>
+                            </div>
+                        </div>
+                        <div class="cert-item">
+                            <i class="fas fa-certificate cert-icon"></i>
+                            <div class="cert-info">
+                                <div class="cert-name">AWS Cloud Practitioner Essentials</div>
+                                <div class="cert-issuer">Amazon Web Services</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+
+            <!-- CONTACT -->
+            <section class="section contact-section" id="contact">
+                <div class="section-content-centered">
+                    <div class="section-header">
+                        <h3>Contact</h3>
+                    </div>
+                    <div class="contact-links-grid">
+                        <a href="https://github.com/dionsiji" target="_blank" class="contact-card">
+                            <i class="fab fa-github"></i>
+                            <span>GitHub</span>
+                        </a>
+                        <a href="https://www.linkedin.com/in/dionsiji/" target="_blank" class="contact-card">
+                            <i class="fab fa-linkedin"></i>
+                            <span>LinkedIn</span>
+                        </a>
+                    </div>
+                    <p class="contact-message">I am always open to collaboration, learning opportunities, and
+                        internships related to software development or artificial intelligence.</p>
+                </div>
+            </section>
+
+        </main>
+
     </div>
-</div>
 
-<!-- Minimalist Navigation Bar -->
-<nav class="nav-bar">
-    <div class="nav-links">
-        <a href="#projects" class="scroll-link">View Projects</a>
-        <a href="#techstack" class="scroll-link">Tech Stack</a>
-        <a href="#github" class="scroll-link">GitHub</a>
-        <a href="#contact" class="scroll-link">Contact</a>
-    </div>
-</nav>
 
-<!-- Floating Controls -->
-<div class="controls">
-    <a href="{{ url_for('admin') }}" class="control-btn" style="text-decoration: none; color: inherit;"
-        title="Admin Updates"><i class="fas fa-cog"></i></a>
-</div>
+    <!-- Scripts -->
+    <script src="https://code.jquery.com/jquery-3.7.0.min.js"></script>
+    <script src="https://unpkg.com/lenis@1.1.18/dist/lenis.min.js"></script>
+    <script src="static/script.js"></script>
 
-<main class="main-container scroll-container">
+</body>
 
-    <!-- Hero / Intro Section (Centered 75:25) -->
-    <section class="section profile-hero" id="profile">
-        <div class="section-content-centered">
-            <div class="profile-content">
-                <h1 class="name">{{ data.profile.name }}</h1>
-                <h2 class="title type-writer" data-text="{{ data.profile.title }}"></h2>
-
-                <div class="hero-description">
-                    <p class="summary">{{ data.profile.summary }}</p>
-                    <p class="summary">{{ data.profile.interests }}</p>
-                    <p class="summary">{{ data.profile.passion }}</p>
-                </div>
-
-                <div class="cta-group">
-                    <a href="#projects" class="cta-btn scroll-link">View Projects</a>
-                    <a href="{{ data.profile.github }}" target="_blank" class="cta-btn secondary"><i
-                            class="fab fa-github"></i> GitHub</a>
-                    <a href="{{ data.profile.linkedin }}" target="_blank" class="cta-btn secondary"><i
-                            class="fab fa-linkedin"></i> LinkedIn</a>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- About Section (Centered 75:25) -->
-    <section class="section about" id="about">
-        <div class="section-content-centered">
-            <div class="section-header">
-                <h3>About</h3>
-            </div>
-            <div class="about-content">
-                {% for paragraph in data.about.paragraphs %}
-                <p class="about-paragraph">{{ paragraph }}</p>
-                {% endfor %}
-            </div>
-        </div>
-    </section>
-
-    <!-- Current Focus Section (Centered 75:25) -->
-    <section class="section current-focus" id="focus">
-        <div class="section-content-centered">
-            <div class="section-header">
-                <h3>Current Focus</h3>
-            </div>
-            <div class="focus-list">
-                {% for item in data.current_focus %}
-                <div class="focus-item">
-                    <span class="focus-icon"><i class="fas fa-chevron-right"></i></span>
-                    <span>{{ item }}</span>
-                </div>
-                {% endfor %}
-            </div>
-            <p class="focus-note">This section highlights the areas I am actively improving in.</p>
-        </div>
-    </section>
-
-    <!-- Tech Stack Section (Centered 75:25) -->
-    <section class="section tech-stack" id="techstack">
-        <div class="section-content-centered">
-            <div class="section-header">
-                <h3>Tech Stack</h3>
-            </div>
-
-            <div class="tech-grid">
-                <div class="tech-group">
-                    <h4>Languages</h4>
-                    <div class="tech-tags">
-                        {% for lang in data.tech_stack.languages %}
-                        <span class="tech-tag">{{ lang }}</span>
-                        {% endfor %}
-                    </div>
-                </div>
-
-                <div class="tech-group">
-                    <h4>Frameworks</h4>
-                    <div class="tech-tags">
-                        {% for fw in data.tech_stack.frameworks %}
-                        <span class="tech-tag">{{ fw }}</span>
-                        {% endfor %}
-                    </div>
-                </div>
-
-                <div class="tech-group">
-                    <h4>Tools & Platforms</h4>
-                    <div class="tech-tags">
-                        {% for tool in data.tech_stack.tools %}
-                        <span class="tech-tag">{{ tool }}</span>
-                        {% endfor %}
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Projects Section (Full Width / Columnar) -->
-    <section class="section projects" id="projects">
-        <div class="section-header">
-            <h3>Projects</h3>
-        </div>
-
-        <div class="project-grid">
-            {% for project in data.projects %}
-            <div class="card project-card">
-                {% if project.hosted %}
-                <div class="hosted-badge">Hosted</div>
-                {% endif %}
-                <h4>{{ project.title }}</h4>
-                <p class="project-description">{{ project.description }}</p>
-
-                <div class="project-tech">
-                    {% for tech in project.tech_stack %}
-                    <span class="tech-pill">{{ tech }}</span>
-                    {% endfor %}
-                </div>
-
-                <div class="tags">
-                    {% for tag in project.tags %}
-                    <span class="tag">{{ tag }}</span>
-                    {% endfor %}
-                </div>
-
-                <div class="project-buttons">
-                    {% if project.live %}
-                    <a href="{{ project.live }}" target="_blank" class="project-btn primary-btn">
-                        <i class="fas fa-lightbulb"></i> View Project
-                    </a>
-                    {% endif %}
-                    {% if project.github %}
-                    <a href="{{ project.github }}" target="_blank" class="project-btn secondary-btn">
-                        <i class="fab fa-github"></i> View GitHub
-                    </a>
-                    {% endif %}
-                </div>
-
-                {% if project.note %}
-                <p class="project-note"><i class="fas fa-info-circle"></i> Note: {{ project.note }}</p>
-                {% endif %}
-            </div>
-            {% endfor %}
-        </div>
-    </section>
-
-    <!-- GitHub Section (Centered 75:25) -->
-    <section class="section github-section" id="github">
-        <div class="section-content-centered">
-            <div class="section-header">
-                <h3>GitHub</h3>
-            </div>
-            <div class="github-content">
-                <p>I regularly build projects to improve my development skills and explore new technologies.</p>
-                <p>You can explore all my repositories and ongoing work on GitHub.</p>
-                <div class="github-cta">
-                    <a href="{{ data.contact.github }}" target="_blank" class="cta-btn">
-                        <i class="fab fa-github"></i> View GitHub
-                    </a>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Contact Section (Centered 75:25) -->
-    <section class="section contact-section" id="contact">
-        <div class="section-content-centered">
-            <div class="section-header">
-                <h3>Contact</h3>
-            </div>
-            <div class="contact-content">
-                <div class="contact-links-grid">
-                    <a href="{{ data.contact.github }}" target="_blank" class="contact-card">
-                        <i class="fab fa-github"></i>
-                        <span>GitHub</span>
-                    </a>
-                    <a href="{{ data.contact.linkedin }}" target="_blank" class="contact-card">
-                        <i class="fab fa-linkedin"></i>
-                        <span>LinkedIn</span>
-                    </a>
-                </div>
-                <p class="contact-message">{{ data.contact.message }}</p>
-            </div>
-        </div>
-    </section>
-
-</main>
-
-{% endblock %}
+</html>
